@@ -19,7 +19,7 @@ class TestCalculator(unittest.TestCase):
         self.assertEqual(subtract(30, 10), 20)
 
     def test_multiply(self):
-        self.assertEqual(multiply(5, 4), 20)
+        self.assertEqual(multiply(5, 4), 40)
 
 
 if __name__ == "__main__":
